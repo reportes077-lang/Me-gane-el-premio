@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>me gane el baloto</title>
+  <style>
+    body {
+      margin: 0;
+      display: grid;
+      place-items: center;
+      height: 100vh;
+      background: radial-gradient(circle at 50% 50%, #0f172a 0%, #020617 100%);
+      font-family: 'Poppins', system-ui, sans-serif;
+      color: #fff;
+    }
+
+    .card {
+      background: linear-gradient(135deg, #06b6d4, #6366f1);
+      border-radius: 20px;
+      padding: 24px 36px;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      animation: floaty 6s ease-in-out infinite;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(120deg, rgba(255,255,255,0.1), rgba(255,255,255,0));
+      transform: translateX(-100%);
+      animation: shine 5s linear infinite;
+    }
+
+    @keyframes shine {
+      0% { transform: translateX(-100%); }
+      50% { transform: translateX(100%); }
+      100% { transform: translateX(100%); }
+    }
+
+    @keyframes floaty {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+
+    .emoji {
+      background: rgba(255,255,255,0.15);
+      width: 60px;
+      height: 60px;
+      border-radius: 16px;
+      display: grid;
+      place-items: center;
+      font-size: 30px;
+      flex-shrink: 0;
+    }
+
+    .text {
+      text-align: left;
+    }
+
+    .text p {
+      margin: 0;
+      font-weight: 600;
+      font-size: 1.2rem;
+    }
+
+    .number {
+      margin-top: 4px;
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: #e0f2fe;
+    }
+
+    @media (max-width: 480px) {
+      .card {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+      }
+      .emoji {
+        width: 50px;
+        height: 50px;
+        font-size: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="emoji">🏆</div>
+    <div class="text">
+      <p>me gane el baloto con este<br>mega número.</p>
+      <div class="number">+57 3507432246</div>
+    </div>
+  </div>
+</body>
+</html>
